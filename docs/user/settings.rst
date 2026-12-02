@@ -19,6 +19,9 @@ UCI configuration options should be placed in
   the server as well.
 - ``verbose_mode``: Can be enabled by setting to ``1`` to assist in
   :doc:`debugging <debugging>`. The default is ``0`` (disabled).
+- ``debug_mode``: Set to ``1`` to send the agent's standard output and
+  standard error to the system log. Some messages may appear twice.
+  The default is ``0`` (disabled).
 - ``required_memory``: Minimum available memory required to temporarily
   store data. Defaults to ``0.05`` (5 percent).
 - ``max_retries``: Maximum number of retries if there is a failure in
